@@ -1,3 +1,5 @@
+### 安装成功
+```
 #############################################################
 #
 # [Install Successful]
@@ -9,3 +11,4 @@
 # you must copy the cert  /root/my_key/ca.cert.pem  to the client and install it.
 #
 #############################################################
+```
